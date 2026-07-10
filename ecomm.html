@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StyleHub - Capstone E-Commerce App</title>
+<link rel="stylesheet" href="ecomm.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <h2 class="logo">Style<span>Hub</span></h2>
+      <div class="search-wrap">
+        <input type="text" id="searchInput" placeholder="Search for products...">
+      </div>
+      <div class="topbar-icons">
+        <button id="wishlistBtn">♥ <span id="wishlistCount">0</span></button>
+        <button id="cartBtn">🛍 <span id="cartCount">0</span></button>
+      </div>
+    </div>
+  </header>
+
+
+  <nav class="category-tabs" id="categoryTabs">
+    <button class="tab active" data-category="all">All</button>
+    <button class="tab" data-category="Electronics">Electronics</button>
+    <button class="tab" data-category="Clothing">Clothing</button>
+    <button class="tab" data-category="Books">Books</button>
+    <button class="tab" data-category="Home">Home</button>
+  </nav>
+
+ 
+  <section class="hero-banner">
+    <div class="hero-text">
+      <p class="hero-tag">New Season</p>
+      <h1>Everything You Need,<br>All in One Place</h1>
+      <p class="hero-sub">Curated products across electronics, fashion, books, and home.</p>
+    </div>
+  </section>
+
+  <div class="toolbar">
+    <span id="resultInfo"></span>
+    <div class="toolbar-right">
+      <select id="sortSelect">
+        <option value="default">Sort By</option>
+        <option value="priceLowHigh">Price: Low to High</option>
+        <option value="priceHighLow">Price: High to Low</option>
+        <option value="ratingHighLow">Rating: High to Low</option>
+      </select>
+      <button id="gridViewBtn" class="view-btn active">▦</button>
+      <button id="listViewBtn" class="view-btn">☰</button>
+    </div>
+  </div>
+  <main class="product-grid" id="productGrid"></main>
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-box" id="modalBox"></div>
+  </div>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-header">
+      <h2>Your Cart</h2>
+      <button id="closeCart">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <p>Total: ₹<span id="cartTotal">0</span></p>
+      <button id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> StyleHub — Capstone Project by Shalini Singineedi</p>
+  </footer>
+
+<script src="ecomm.js"></script>
+</body>
+</html>
